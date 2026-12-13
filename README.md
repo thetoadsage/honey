@@ -30,6 +30,7 @@ docker run -p 4173:4173 -v /path/to/config:/app/dist/config ghcr.io/thetoadsage/
 ```
 
 - `-p 4173:4173` - exposes HTTP port to your machine
+- Behind a reverse proxy, add `-e __VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS=dashboard.example.org` to the Docker options. Replace the example with your dashboard hostname, without a scheme or port.
 - `-v /path/to/config:/app/dist/config` - mounts config directory to your local filesystem, missing config files will be created automatically
 
 If you have custom icons or background images, you can freely put them in `config` dir.
